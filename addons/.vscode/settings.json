@@ -1,0 +1,16 @@
+{
+	"Lua.workspace.library": [
+		"${addons}/garrysmod/module/library",
+		"${addons}/darkrp/module/library"
+	],
+	"Lua.diagnostics.globals": [
+		"DarkRP"
+	],
+	"Lua.diagnostics.disable": [
+		"undefined-global",
+		"lowercase-global",
+		"duplicate-set-field",
+		"need-check-nil",
+		"inject-field"
+	]
+}
